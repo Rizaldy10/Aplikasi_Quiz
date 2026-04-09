@@ -1,0 +1,202 @@
+{
+  "soal_umum": [
+    {
+      "id": 1,
+      "kategori": "TWK",
+      "pertanyaan": "Pengamalan Pancasila dalam kehidupan sehari-hari yang mencerminkan sila ke-2 adalah...",
+      "pilihan": [
+        "Menghargai hasil karya orang lain",
+        "Menjunjung tinggi nilai kemanusiaan dan gemar melakukan kegiatan kemanusiaan",
+        "Mengutamakan musyawarah untuk mufakat",
+        "Cinta tanah air dan bangsa"
+      ],
+      "jawaban_benar": 1,
+      "penjelasan": "Sila ke-2 (Kemanusiaan yang Adil dan Beradab) menekankan pada tenggang rasa dan aksi kemanusiaan."
+    },
+    {
+      "id": 2,
+      "kategori": "TWK",
+      "pertanyaan": "Mahkamah Konstitusi (MK) memiliki kewenangan untuk memutus sengketa hasil pemilihan umum. Hal ini diatur dalam...",
+      "pilihan": ["UUD 1945 Pasal 24C", "UUD 1945 Pasal 24A", "UUD 1945 Pasal 1", "UUD 1945 Pasal 3"],
+      "jawaban_benar": 0,
+      "penjelasan": "Pasal 24C UUD 1945 mengatur tentang wewenang MK, termasuk sengketa hasil pemilu."
+    },
+    {
+      "id": 3,
+      "kategori": "TIU",
+      "pertanyaan": "Mobil : Bensin = Pelari : ...",
+      "pilihan": ["Sepatu", "Lintasan", "Makanan", "Oksigen"],
+      "jawaban_benar": 2,
+      "penjelasan": "Mobil membutuhkan bensin sebagai sumber energi agar bisa bergerak, Pelari membutuhkan makanan sebagai energi."
+    },
+    {
+      "id": 4,
+      "kategori": "TIU",
+      "pertanyaan": "Jika 2x + 5 = 15, maka nilai dari x + 10 adalah...",
+      "pilihan": ["15", "20", "5", "10"],
+      "jawaban_benar": 0,
+      "penjelasan": "2x = 10, maka x = 5. Nilai x + 10 = 5 + 10 = 15."
+    },
+    {
+      "id": 5,
+      "kategori": "TWK",
+      "pertanyaan": "Siapakah tokoh yang mengusulkan konsep 'Nasionalisme, Internasionalisme, Mufakat, Kesejahteraan Sosial, dan Ketuhanan' pada 1 Juni 1945?",
+      "pilihan": ["Moh. Hatta", "Ir. Soekarno", "Mr. Soepomo", "Moh. Yamin"],
+      "jawaban_benar": 1,
+      "penjelasan": "Ir. Soekarno menyampaikan pidato Lahirnya Pancasila pada 1 Juni 1945."
+    },
+    {
+      "id": 6,
+      "kategori": "TIU",
+      "pertanyaan": "Deret angka: 2, 4, 8, 16, ... Angka berikutnya adalah?",
+      "pilihan": ["24", "32", "64", "20"],
+      "jawaban_benar": 1,
+      "penjelasan": "Pola deret adalah perkalian dua (x2)."
+    },
+    {
+      "id": 7,
+      "kategori": "TWK",
+      "pertanyaan": "Semboyan Bhinneka Tunggal Ika diambil dari kitab Sutasoma karangan...",
+      "pilihan": ["Mpu Prapanca", "Mpu Tantular", "Mpu Gandring", "Mpu Sedah"],
+      "jawaban_benar": 1,
+      "penjelasan": "Mpu Tantular menulis kitab Sutasoma pada zaman kerajaan Majapahit."
+    },
+    {
+      "id": 8,
+      "kategori": "TIU",
+      "pertanyaan": "Semua mamalia menyusui. Paus adalah mamalia. Maka...",
+      "pilihan": ["Paus tidak menyusui", "Paus adalah ikan", "Paus menyusui", "Semua ikan menyusui"],
+      "jawaban_benar": 2,
+      "penjelasan": "Silogisme sederhana: Jika A=B dan C=A, maka C=B."
+    },
+    {
+      "id": 9,
+      "kategori": "TWK",
+      "pertanyaan": "Badan yang bertugas menyelidiki usaha-usaha persiapan kemerdekaan Indonesia adalah...",
+      "pilihan": ["PPKI", "KNIP", "BPUPKI", "Budi Utomo"],
+      "jawaban_benar": 2,
+      "penjelasan": "BPUPKI (Dokuritsu Junbi Cosakai) dibentuk untuk menyelidiki persiapan kemerdekaan."
+    },
+    {
+      "id": 10,
+      "kategori": "TIU",
+      "pertanyaan": "Harga 3 buah buku adalah Rp 15.000. Berapakah harga 1 lusin buku?",
+      "pilihan": ["Rp 45.000", "Rp 50.000", "Rp 60.000", "Rp 75.000"],
+      "jawaban_benar": 2,
+      "penjelasan": "Harga 1 buku = 5.000. 1 lusin (12 buku) x 5.000 = 60.000."
+    },
+    {
+        "id": 11, "kategori": "TWK", "pertanyaan": "UUD 1945 telah mengalami empat kali amandemen. Amandemen pertama dilakukan pada tahun...", "pilihan": ["1998", "1999", "2000", "2001"], "jawaban_benar": 1, "penjelasan": "Amandemen pertama disahkan pada 19 Oktober 1999."
+    },
+    {
+        "id": 12, "kategori": "TIU", "pertanyaan": "Gergaji : Kayu = Pisau : ...", "pilihan": ["Daging", "Sendok", "Tajam", "Besi"], "jawaban_benar": 0, "penjelasan": "Gergaji digunakan untuk memotong kayu, pisau digunakan untuk memotong daging."
+    },
+    {
+        "id": 13, "kategori": "TWK", "pertanyaan": "Veto adalah hak untuk membatalkan keputusan yang dimiliki oleh anggota tetap dewan keamanan...", "pilihan": ["ASEAN", "PBB", "WHO", "UNESCO"], "jawaban_benar": 1, "penjelasan": "Hak Veto dimiliki oleh 5 negara anggota tetap Dewan Keamanan PBB."
+    },
+    {
+        "id": 14, "kategori": "TIU", "pertanyaan": "Jika hari ini adalah Senin, maka 100 hari lagi adalah hari...", "pilihan": ["Selasa", "Rabu", "Kamis", "Jumat"], "jawaban_benar": 1, "penjelasan": "100 dibagi 7 sisa 2. Senin + 2 hari = Rabu. (Mohon maaf, koreksi: 100/7 = 14 sisa 2. Senin+2 = Rabu)."
+    },
+    {
+        "id": 15, "kategori": "TWK", "pertanyaan": "Kepala negara Indonesia adalah Presiden, sedangkan kepala pemerintahan Indonesia adalah...", "pilihan": ["Perdana Menteri", "Raja", "Presiden", "Ketua MPR"], "jawaban_benar": 2, "penjelasan": "Indonesia menganut sistem presidensial dimana Presiden adalah kepala negara sekaligus kepala pemerintahan."
+    },
+    {
+        "id": 16, "kategori": "TIU", "pertanyaan": "Pedal : Sepeda = Motor : ...", "pilihan": ["Roda", "Bensin", "Stang", "Starter"], "jawaban_benar": 1, "penjelasan": "Pedal menggerakkan sepeda, bensin/mesin menggerakkan motor."
+    },
+    {
+        "id": 17, "kategori": "TWK", "pertanyaan": "Lembaga yang berwenang melantik Presiden dan Wakil Presiden adalah...", "pilihan": ["DPR", "MK", "MPR", "KY"], "jawaban_benar": 2, "penjelasan": "Berdasarkan UUD 1945, MPR berwenang melantik Presiden dan/atau Wakil Presiden."
+    },
+    {
+        "id": 18, "kategori": "TIU", "pertanyaan": "Sebuah toko memberikan diskon 20%. Jika harga baju Rp 100.000, berapa harga setelah diskon?", "pilihan": ["Rp 20.000", "Rp 80.000", "Rp 90.000", "Rp 70.000"], "jawaban_benar": 1, "penjelasan": "Diskon = 20.000. Harga akhir = 100.000 - 20.000 = 80.000."
+    },
+    {
+        "id": 19, "kategori": "TWK", "pertanyaan": "Lagu kebangsaan Indonesia Raya diciptakan oleh...", "pilihan": ["Kusbini", "Ibu Sud", "W.R. Soepratman", "C. Simanjuntak"], "jawaban_benar": 2, "penjelasan": "Wage Rudolf Soepratman menciptakan lagu Indonesia Raya."
+    },
+    {
+        "id": 20, "kategori": "TIU", "pertanyaan": "A, C, E, G, ... Huruf selanjutnya adalah?", "pilihan": ["H", "I", "J", "K"], "jawaban_benar": 1, "penjelasan": "Lompat satu huruf (A-b-C-d-E-f-G-h-I)."
+    },
+    {
+        "id": 21, "kategori": "TWK", "pertanyaan": "Aparatur Sipil Negara (ASN) terdiri dari PNS dan...", "pilihan": ["Honorer", "PPPK", "TNI", "Polri"], "jawaban_benar": 1, "penjelasan": "Berdasarkan UU ASN, ASN terdiri dari Pegawai Negeri Sipil dan Pegawai Pemerintah dengan Perjanjian Kerja."
+    },
+    {
+        "id": 22, "kategori": "TIU", "pertanyaan": "0, 1, 1, 2, 3, 5, 8, ... Angka berikutnya adalah?", "pilihan": ["10", "12", "13", "15"], "jawaban_benar": 2, "penjelasan": "Deret Fibonacci (jumlah dua angka sebelumnya)."
+    },
+    {
+        "id": 23, "kategori": "TWK", "pertanyaan": "Sila keempat Pancasila dilambangkan dengan...", "pilihan": ["Bintang", "Rantai", "Pohon Beringin", "Kepala Banteng"], "jawaban_benar": 3, "penjelasan": "Sila ke-4 dilambangkan dengan Kepala Banteng."
+    }
+  ],
+  "soal_wilayah": {
+    "indonesia_umum": [
+      {
+        "id": "REG_1",
+        "pertanyaan": "Provinsi termuda di Indonesia yang disahkan tahun 2022 adalah...",
+        "pilihan": ["Papua Barat Daya", "Kalimantan Utara", "Banten", "Sulawesi Barat"],
+        "jawaban_benar": 0,
+        "penjelasan": "Papua Barat Daya adalah provinsi ke-38 yang disahkan pada akhir 2022."
+      },
+      {
+        "id": "REG_2",
+        "pertanyaan": "Ibu kota negara Indonesia yang baru (IKN) terletak di provinsi...",
+        "pilihan": ["Kalimantan Barat", "Kalimantan Timur", "Kalimantan Selatan", "Kalimantan Tengah"],
+        "jawaban_benar": 1,
+        "penjelasan": "IKN Nusantara berlokasi di Penajam Paser Utara, Kalimantan Timur."
+      },
+      {
+        "id": "REG_3",
+        "pertanyaan": "Danau terbesar di Indonesia adalah...",
+        "pilihan": ["Danau Singkarak", "Danau Toba", "Danau Poso", "Danau Sentani"],
+        "jawaban_benar": 1,
+        "penjelasan": "Danau Toba di Sumatera Utara adalah danau vulkanik terbesar."
+      },
+      {
+        "id": "REG_4",
+        "pertanyaan": "Senjata tradisional khas dari Jawa Barat adalah...",
+        "pilihan": ["Keris", "Rencong", "Kujang", "Mandau"],
+        "jawaban_benar": 2,
+        "penjelasan": "Kujang merupakan senjata tajam legendaris masyarakat Sunda."
+      },
+      {
+        "id": "REG_5",
+        "pertanyaan": "Rumah adat Honai berasal dari daerah...",
+        "pilihan": ["NTT", "Maluku", "Papua", "Sulawesi"],
+        "jawaban_benar": 2,
+        "penjelasan": "Honai adalah rumah khas suku Dani di pegunungan Papua."
+      },
+      {
+        "id": "REG_6",
+        "pertanyaan": "Suku Asmat merupakan suku yang mendiami wilayah...",
+        "pilihan": ["Papua", "Sumatera", "Kalimantan", "Bali"],
+        "jawaban_benar": 0,
+        "penjelasan": "Suku Asmat dikenal dengan ukiran kayunya dan mendiami Papua."
+      },
+      {
+        "id": "REG_7",
+        "pertanyaan": "Candi Borobudur terletak di wilayah provinsi...",
+        "pilihan": ["Jawa Barat", "Jawa Tengah", "Jawa Timur", "DIY"],
+        "jawaban_benar": 1,
+        "penjelasan": "Candi Borobudur berada di Kabupaten Magelang, Jawa Tengah."
+      },
+      {
+        "id": "REG_8",
+        "pertanyaan": "Lagu daerah 'Ampar-Ampar Pisang' berasal dari...",
+        "pilihan": ["Kalimantan Selatan", "Sulawesi Selatan", "Sumatera Barat", "Papua"],
+        "jawaban_benar": 0,
+        "penjelasan": "Lagu ini diciptakan oleh Hamiedan AC dari Kalimantan Selatan."
+      },
+      {
+        "id": "REG_9",
+        "pertanyaan": "Pahlawan nasional Cut Nyak Dien berasal dari...",
+        "pilihan": ["Aceh", "Medan", "Padang", "Palembang"],
+        "jawaban_benar": 0,
+        "penjelasan": "Cut Nyak Dien adalah pejuang wanita dari Aceh."
+      },
+      {
+        "id": "REG_10",
+        "pertanyaan": "Taman Nasional Komodo terletak di provinsi...",
+        "pilihan": ["NTB", "NTT", "Bali", "Papua"],
+        "jawaban_benar": 1,
+        "penjelasan": "Terletak di Kepulauan Nusa Tenggara Timur."
+      }
+    ]
+  }
+}
